@@ -1,5 +1,9 @@
 # AI Tool Recommender + Directory Template
 
+<p align="center">
+  <img src="assets/hero.png" alt="AI Tool Recommender — Stop guessing. Find the right AI tools for you. Beautiful dark premium interface with 60-second personalized quiz and curated directory of free AI tools." width="100%" />
+</p>
+
 A beautiful, animated, dual-purpose web app with a **personalized quiz** and a **filterable directory** of genuinely good free AI tools.
 
 **Written by noCode Human** (nocodehuman.ai)
