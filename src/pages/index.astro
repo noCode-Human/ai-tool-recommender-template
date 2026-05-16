@@ -1,5 +1,6 @@
 ---
-
+import ToolRecommender from '../components/ToolRecommender';
+import '../styles/global.css';
 ---
 
 <html lang="en">
@@ -9,9 +10,10 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>AI Tool Recommender — noCode Human</title>
+		<meta name="description" content="60-second quiz. Find the AI tools that actually fit how you build. No sponsored bullshit." />
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<ToolRecommender client:load />
 	</body>
 </html>
